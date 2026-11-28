@@ -1,13 +1,6 @@
 # MovieList — Discover Movies
 
-Aplikasi web katalog film berbasis React dan Vite yang terintegrasi dengan The Movie Database (TMDB) REST API v3. Proyek ini dikembangkan untuk memenuhi tugas mata kuliah Pengembangan Aplikasi Web (PAW) dengan menerapkan arsitektur komponen modular, client-side routing, manajemen state lokal maupun global, custom hooks, serta deployment ke Vercel.
-
-Pengembang:
-- Nama: Devi Aliyanti
-- NIM: 124750029
-- Program Studi: Teknik Informatika — UIN Sunan Gunung Djati Bandung
-- GitHub: [github.com/devialiyanti](https://github.com/devialiyanti)
-- Repository: [github.com/devialiyanti/movielist](https://github.com/devialiyanti/movielist)
+Aplikasi web katalog film berbasis React dan Vite yang terintegrasi dengan The Movie Database (TMDB) REST API v3. Proyek ini dikembangkan untuk memenuhi tugas mata kuliah Pengembangan Aplikasi Web (PAW) dengan menerapkan arsitektur komponen modular, client-side routing, manajemen state lokal maupun global, custom hooks.
 
 ---
 
